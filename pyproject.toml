@@ -1,0 +1,12 @@
+[project]
+name = "data-lineage-integrity-snapshotter"
+version = "0.1.0"
+description = "Automated schema and distribution audit trail for reproducible data pipelines."
+dependencies = [
+    "pydantic>=2.0.0",
+    "fastapi>=0.100.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "uvicorn>=0.23.0"
+]
+requires-python = ">=3.11"
